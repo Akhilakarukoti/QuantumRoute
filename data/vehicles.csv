@@ -1,6 +1,0 @@
-vehicle_id,capacity,fuel_efficiency,max_distance,vehicle_type,fuel_cost_per_liter
-TRUCK001,1500,8.5,300,Truck,1.45
-VAN002,800,12.0,250,Van,1.45
-TRUCK003,2000,7.2,400,Truck,1.45
-VAN004,600,14.5,200,Van,1.45
-BIKE005,50,45.0,150,Motorcycle,1.35
